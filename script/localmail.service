@@ -1,0 +1,22 @@
+[Unit]
+Description=Mail server (Python)
+After=network.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# Create this system user with no login rights and home at WorkingDirectory
+User=localmail
+Group=localmail
+# Create the WorkingDirectory with access rights of the User and Group, and put all the files and folders in there
+WorkingDirectory=/opt/localmail
+# Runs virtual environment
+ExecStart=/opt/localmail/.venv/bin/python /opt/localmail/mail_server.py
+# Also: always
+Restart=on-failure
+# Give it time to close properly
+RestartSec=15
+Environment="PYTHONUNBUFFERED=1"
+
+[Install]
+WantedBy=multi-user.target

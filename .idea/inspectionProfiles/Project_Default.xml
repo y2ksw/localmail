@@ -1,0 +1,62 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="GrazieInspection" enabled="false" level="GRAMMAR_ERROR" enabled_by_default="false" />
+    <inspection_tool class="LanguageDetectionInspection" enabled="false" level="WARNING" enabled_by_default="false" />
+    <inspection_tool class="PyBroadExceptionInspection" enabled="false" level="WEAK WARNING" enabled_by_default="false" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="annotated-types" />
+          <option value="beautifulsoup4" />
+          <option value="blinker" />
+          <option value="certifi" />
+          <option value="cffi" />
+          <option value="charset-normalizer" />
+          <option value="click" />
+          <option value="cssmin" />
+          <option value="dominate" />
+          <option value="Flask" />
+          <option value="Flask-Bootstrap" />
+          <option value="flask-favicon" />
+          <option value="Flask-HTMLmin" />
+          <option value="Flask-Login" />
+          <option value="Flask-Pretty" />
+          <option value="Flask-SQLAlchemy" />
+          <option value="Flask-WTF" />
+          <option value="greenlet" />
+          <option value="gunicorn" />
+          <option value="htmlmin" />
+          <option value="idna" />
+          <option value="itsdangerous" />
+          <option value="Jinja2" />
+          <option value="MarkupSafe" />
+          <option value="mnemonic" />
+          <option value="packaging" />
+          <option value="pillow" />
+          <option value="pycparser" />
+          <option value="pydantic" />
+          <option value="pydantic_core" />
+          <option value="PyNaCl" />
+          <option value="requests" />
+          <option value="requests-sse" />
+          <option value="soupsieve" />
+          <option value="SQLAlchemy" />
+          <option value="stellar-sdk" />
+          <option value="toml" />
+          <option value="typing_extensions" />
+          <option value="urllib3" />
+          <option value="visitor" />
+          <option value="Werkzeug" />
+          <option value="WTForms" />
+          <option value="xdrlib3" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="SpellCheckingInspection" enabled="false" level="TYPO" enabled_by_default="false">
+      <option name="processCode" value="true" />
+      <option name="processLiterals" value="true" />
+      <option name="processComments" value="true" />
+    </inspection_tool>
+  </profile>
+</component>
